@@ -1,0 +1,24 @@
+{
+  "name": "forma-local",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && vite build",
+    "test": "vitest run src --maxWorkers=1",
+    "browser": "python -B browser_check.py"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "lucide-react": "latest"
+  },
+  "devDependencies": {
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@playwright/test": "latest",
+    "typescript": "~5.9.3",
+    "vite": "latest",
+    "vitest": "latest"
+  }
+}
